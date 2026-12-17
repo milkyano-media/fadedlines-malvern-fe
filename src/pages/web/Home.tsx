@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { Link, useLocation } from "react-router-dom";
 import BookNowButton from "@/components/web/BookNowButton";
 import BgHero2 from "@/assets/web/home/hero.jpeg";
-import Logo from "@/assets/web/icons/logo.svg";
+import Logo from "@/assets/web/icons/new-logo.svg";
 import Instagram from "@/assets/web/icons/Instagram.svg";
 import Tiktok from "@/assets/web/icons/Tiktok.svg";
 import Maps from "@/assets/web/icons/Maps.svg";
@@ -15,13 +15,13 @@ import { getAllBarber, getAllService } from "@/utils/barberApi";
 import { BarberResponse, ServicesResponse, ServicesItem } from "@/interfaces/BookingInterface";
 
 // Preview images (for large preview)
-import Josh from "@/assets/web/barbers/josh.png";
+import Josh from "@/assets/web/barbers/josh.webp";
 // import Mike from "@/assets/web/barbers/mike.png"; // HIDDEN temporarily
-import Humza from "@/assets/web/barbers/humza.png";
-import Liem from "@/assets/web/barbers/liem.png";
+import Humza from "@/assets/web/barbers/humza.webp";
+import Liem from "@/assets/web/barbers/liem.webp";
 // import Roland from "@/assets/web/barbers/roland.png"; // HIDDEN temporarily
 // import Nathan from "@/assets/web/barbers/nathan.png"; // HIDDEN temporarily
-import Simon from "@/assets/web/barbers/simon.png";
+import Simon from "@/assets/web/barbers/simon.webp";
 import Kyan from "@/assets/web/barbers/kyan.webp";
 import Jason from "@/assets/web/barbers/jason.webp";
 import Lucas from "@/assets/web/barbers/lucas.webp";
@@ -30,13 +30,13 @@ import Virone from "@/assets/web/barbers/virone.webp";
 import Alidahir from "@/assets/web/barbers/alidahir.webp";
 
 // Gallery images (for grid thumbnails)
-import JoshGallery from "@/assets/web/barbers/barbers-gallery/josh.png";
+import JoshGallery from "@/assets/web/barbers/barbers-gallery/josh.webp";
 // import MikeGallery from "@/assets/web/barbers/barbers-gallery/mike.png"; // HIDDEN temporarily
-import HumzaGallery from "@/assets/web/barbers/barbers-gallery/humza.png";
-import LiemGallery from "@/assets/web/barbers/barbers-gallery/liem.png";
+import HumzaGallery from "@/assets/web/barbers/barbers-gallery/humza.webp";
+import LiemGallery from "@/assets/web/barbers/barbers-gallery/liem.webp";
 // import RolandGallery from "@/assets/web/barbers/barbers-gallery/roland.png"; // HIDDEN temporarily
 // import NathanGallery from "@/assets/web/barbers/barbers-gallery/nathan.png"; // HIDDEN temporarily
-import SimonGallery from "@/assets/web/barbers/barbers-gallery/simon.png";
+import SimonGallery from "@/assets/web/barbers/barbers-gallery/simon.webp";
 import KyanGallery from "@/assets/web/barbers/barbers-gallery/kyan.webp";
 import JasonGallery from "@/assets/web/barbers/barbers-gallery/jason.webp";
 import LucasGallery from "@/assets/web/barbers/barbers-gallery/lucas.webp";
@@ -445,21 +445,21 @@ export default function Home() {
         <meta name="twitter:card" content="summary_large_img" />
       </Helmet>
 
-      <section className="flex flex-col justify-center items-center relative pt-28 md:pt-40">
+      <section className="flex min-h-[620px] md:min-h-[760px] flex-col justify-center items-center relative overflow-hidden pt-28 pb-20 md:pt-40 md:pb-28">
         <img
           alt="hero image"
           width={500}
           height={500}
           src={BgHero2}
-          className="top-0 absolute w-full h-full object-cover -z-10"
+          className="top-0 absolute w-full h-full object-cover -z-10 scale-[1.02] blur-[2px]"
         />
-        <div className="top-0 absolute w-full h-full object-cover z-0 bg-gradient-to-b from-black/80 to-black" />
+        <div className="top-0 absolute w-full h-full object-cover z-0 bg-gradient-to-b from-white/25 via-white/55 to-[#f5f5f3]" />
         <div className="flex flex-col justify-center items-center text-center gap-6 z-10">
-          <div className="flex flex-col">
+          <div className="flex flex-col items-center px-4 w-full">
             <img
               src={Logo}
               alt="Fadedlines Barber Shop"
-              className="w-[20rem] md:w-[25rem] h-auto"
+              className="w-full max-w-[26rem] md:max-w-[32rem] h-auto"
             />
           </div>
           <BookNowButton onClick={handleHeroBookNowClick} className="px-14 md:px-16 py-4 md:py-5" />
@@ -471,13 +471,13 @@ export default function Home() {
               rel="noopener noreferrer"
               className="transition-all duration-300 hover:scale-110"
               style={{
-                filter: 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))'
+                filter: 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))'
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(255, 255, 255, 0.9)) drop-shadow(0 0 25px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 40px rgba(255, 255, 255, 0.3))';
+                e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(0, 0, 0, 0.28)) drop-shadow(0 0 25px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 40px rgba(0, 0, 0, 0.09))';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))';
+                e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))';
               }}
             >
               <img alt="Instagram" src={Instagram} className="w-12 h-auto" />
@@ -488,13 +488,13 @@ export default function Home() {
               rel="noopener noreferrer"
               className="transition-all duration-300 hover:scale-110"
               style={{
-                filter: 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))'
+                filter: 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))'
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(255, 255, 255, 0.9)) drop-shadow(0 0 25px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 40px rgba(255, 255, 255, 0.3))';
+                e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(0, 0, 0, 0.28)) drop-shadow(0 0 25px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 40px rgba(0, 0, 0, 0.09))';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))';
+                e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))';
               }}
             >
               <img alt="TikTok" src={Tiktok} className="w-12 h-auto" />
@@ -505,13 +505,13 @@ export default function Home() {
               rel="noopener noreferrer"
               className="transition-all duration-300 hover:scale-110"
               style={{
-                filter: 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))'
+                filter: 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))'
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(255, 255, 255, 0.9)) drop-shadow(0 0 25px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 40px rgba(255, 255, 255, 0.3))';
+                e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(0, 0, 0, 0.28)) drop-shadow(0 0 25px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 40px rgba(0, 0, 0, 0.09))';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))';
+                e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))';
               }}
             >
               <img alt="Google Maps" src={Maps} className="w-12 h-auto" />
@@ -522,13 +522,13 @@ export default function Home() {
               rel="noopener noreferrer"
               className="transition-all duration-300 hover:scale-110"
               style={{
-                filter: 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))'
+                filter: 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))'
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(255, 255, 255, 0.9)) drop-shadow(0 0 25px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 40px rgba(255, 255, 255, 0.3))';
+                e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(0, 0, 0, 0.28)) drop-shadow(0 0 25px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 40px rgba(0, 0, 0, 0.09))';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))';
+                e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))';
               }}
             >
               <img alt="Google Review" src={GoogleReview} className="w-12 h-auto" />
@@ -543,14 +543,20 @@ export default function Home() {
           >
             <path
               d="M50.582 0.216618L54.9987 4.63745L30.9279 28.7166C30.5422 29.1048 30.0835 29.4128 29.5783 29.623C29.0731 29.8332 28.5313 29.9414 27.9841 29.9414C27.4369 29.9414 26.8951 29.8332 26.3899 29.623C25.8847 29.4128 25.4261 29.1048 25.0404 28.7166L0.957032 4.63745L5.3737 0.220782L27.9779 22.8208L50.582 0.216618Z"
-              fill="#33FF00"
+              fill="#111111"
             />
           </svg>
         </div>
       </section>
 
-      <section className="relative z-20 w-full flex flex-col justify-center md:max-w-screen-xl mx-auto pt-0 pb-0 md:pt-2 md:pb-[4rem] mb-[-2rem] md:mb-0">
-        <div className="container mx-auto px-2 md:px-8 scale-[90%] md:scale-100 origin-top">
+      <section className="relative z-20 w-full flex flex-col justify-center md:max-w-screen-xl mx-auto my-0 md:my-14 py-10 md:py-16 bg-[#eaeae7] border-y md:border border-black/15 md:rounded-[2.5rem] shadow-[0_24px_80px_rgba(0,0,0,0.08)]">
+        <div className="container mx-auto px-4 md:px-8">
+
+          <div className="mb-8 md:mb-12 text-center text-black">
+            <p className="text-xs md:text-sm font-bold tracking-[0.35em] uppercase">Faded Lines</p>
+            <h2 className="mt-3 text-3xl md:text-5xl font-black tracking-tight">OUR BARBERS</h2>
+            <div className="w-16 h-1 bg-black mx-auto mt-5" />
+          </div>
 
           {/* BARBER NAME CAROUSEL HEADER */}
           <div
@@ -568,14 +574,14 @@ export default function Home() {
                       onClick={() => handleNameClick(index)}
                       className={`relative flex flex-col items-center gap-1 md:gap-2 px-3 md:px-6 py-1 transition-all duration-500 cursor-pointer ${
                         selectedBarber === index
-                          ? "text-[#33FF00]"
+                          ? "text-black"
                           : "text-stone-500"
                       }`}
                     >
                   {/* Thumbnail Image */}
                   <div className={`w-20 h-20 md:w-32 md:h-32 rounded-md overflow-hidden ${
                     selectedBarber === index
-                      ? "ring-2 ring-[#33FF00]"
+                      ? "ring-2 ring-black"
                       : ""
                   }`}>
                     <img
@@ -591,13 +597,13 @@ export default function Home() {
                       {barber.name}
                     </span>
 
-                    {/* GREEN UNDERLINE for active */}
+                    {/* Black underline for the active barber */}
                     {selectedBarber === index && (
-                      <div className="absolute bottom-[-8px] md:bottom-[-10px] left-0 right-0 h-[2px] md:h-[4px] bg-[#33FF00]"></div>
+                      <div className="absolute bottom-[-8px] md:bottom-[-10px] left-0 right-0 h-[2px] md:h-[4px] bg-black"></div>
                     )}
                   </div>
 
-                  {/* DIMMED GREEN SPOTLIGHT GRADIENT EFFECT - From Bottom Up */}
+                  {/* Subtle dark spotlight behind the active barber */}
                   {selectedBarber === index && (
                     <>
                       {/* Main spotlight layer - narrower and positioned below */}
@@ -608,7 +614,7 @@ export default function Home() {
                             width: '180%',
                             height: '250%',
                             bottom: '-15%',
-                            background: "radial-gradient(ellipse 80% 55% at 50% 100%, rgba(51,255,0,0.35) 0%, rgba(51,255,0,0.22) 15%, rgba(51,255,0,0.12) 30%, rgba(51,255,0,0.05) 50%, rgba(51,255,0,0) 75%)",
+                            background: "radial-gradient(ellipse 80% 55% at 50% 100%, rgba(0, 0, 0,0.20) 0%, rgba(0, 0, 0,0.12) 15%, rgba(0, 0, 0,0.07) 30%, rgba(0, 0, 0,0.03) 50%, rgba(0, 0, 0,0) 75%)",
                             filter: "blur(18px)",
                           }}
                         />
@@ -621,7 +627,7 @@ export default function Home() {
                             width: '140%',
                             height: '200%',
                             bottom: '-10%',
-                            background: "radial-gradient(ellipse 70% 45% at 50% 100%, rgba(51,255,0,0.3) 0%, rgba(51,255,0,0.18) 25%, rgba(51,255,0,0.08) 45%, rgba(51,255,0,0) 70%)",
+                            background: "radial-gradient(ellipse 70% 45% at 50% 100%, rgba(0, 0, 0,0.18) 0%, rgba(0, 0, 0,0.10) 25%, rgba(0, 0, 0,0.05) 45%, rgba(0, 0, 0,0) 70%)",
                             filter: "blur(10px)",
                           }}
                         />
@@ -638,53 +644,49 @@ export default function Home() {
           {/* MAIN PREVIEW IMAGE */}
           <div
             ref={previewImageRef}
-            className="max-w-[240px] md:max-w-sm mx-auto mb-4 md:mb-8 overflow-hidden rounded-xl shadow-lg aspect-[0.7]"
+            className="relative w-full max-w-[260px] md:max-w-sm mx-auto mb-4 md:mb-8 overflow-hidden rounded-xl border border-black/20 shadow-[0_18px_45px_rgba(0,0,0,0.18)] aspect-[0.7]"
           >
             <img
               key={selectedBarber}
               src={galleryBarbers[selectedBarber].image}
               alt={galleryBarbers[selectedBarber].name}
-              className="w-full h-full object-cover"
+              className="absolute inset-0 w-full h-full object-cover"
             />
           </div>
 
-          {/* GREEN DIVIDER LINE WITH CTA BUTTON */}
-          <div ref={bookNowButtonRef} className="w-full max-w-screen-md mx-auto mb-4 md:mb-6 relative flex items-center justify-center">
-            <div className="absolute w-full h-[2px] bg-[#33FF00]"></div>
-            <div className="relative z-10 px-4 bg-black">
-              <Link to={`${generateRoute(`/${galleryBarbers[selectedBarber].name.toLowerCase()}/book/services`)}`}>
-                <BookNowButton className="px-8 md:px-12 py-4 md:py-5 text-base md:text-xl whitespace-nowrap">
-                  BOOK WITH {galleryBarbers[selectedBarber].name}
-                </BookNowButton>
-              </Link>
-            </div>
+          {/* Black divider line with booking button */}
+          <div ref={bookNowButtonRef} className="w-full max-w-screen-md mx-auto mb-4 md:mb-6 flex items-center justify-center gap-2 md:gap-4">
+            <div className="h-[2px] flex-1 bg-black" aria-hidden="true" />
+            <Link className="flex shrink-0 items-center justify-center" to={`${generateRoute(`/${galleryBarbers[selectedBarber].name.toLowerCase()}/book/services`)}`}>
+              <BookNowButton className="px-8 md:px-12 py-4 md:py-5 text-base md:text-xl whitespace-nowrap">
+                BOOK WITH {galleryBarbers[selectedBarber].name}
+              </BookNowButton>
+            </Link>
+            <div className="h-[2px] flex-1 bg-black" aria-hidden="true" />
           </div>
 
-          {/* THUMBNAIL GRID (shows all barbers) */}
-          {/* Half-gap / edge-bleed offsets for the divider lines (responsive via CSS vars) */}
-          <div className="max-w-screen-md mx-auto relative px-4 md:px-6 py-2 [--gx:6px] [--gy:14px] [--bx:16px] [--by:8px] md:[--gx:8px] md:[--gy:20px] md:[--bx:24px]">
+          {/* THUMBNAIL GRID (3 columns) */}
+          <div className="w-full max-w-[360px] md:max-w-screen-md mx-auto relative px-1 md:px-0">
 
-            <div className="grid grid-cols-3 gap-x-3 gap-y-7 md:gap-x-4 md:gap-y-10">
-              {gridCells.map((barber, index) => {
-                // Grid Pattern Divider Lines are drawn per-cell so they always land in the
-                // gaps, whatever the row count. Empty cells still draw them, keeping the
-                // pattern a uniform 3-column grid on a partially filled last row.
-                const col = index % 3;
-                const isFirstRow = index < 3;
-                const isLastRow = index >= gridCells.length - 3;
-
-                return (
+            <div className="grid grid-cols-3 gap-x-4 gap-y-6 md:gap-x-9 md:gap-y-12">
+              {gridCells.map((barber, index) => (
                 <div
                   key={index}
                   onClick={barber ? (e) => handleThumbnailClick(barber.originalIndex, e) : undefined}
-                  className={`w-full aspect-square relative ${barber ? "cursor-pointer" : ""}`}
+                  className={`aspect-square relative transition-all duration-200 ${
+                    barber
+                      ? galleryBarbers[selectedBarber]?.originalIndex === barber.originalIndex
+                        ? "cursor-pointer scale-100"
+                        : "cursor-pointer hover:scale-105"
+                      : ""
+                  }`}
                 >
                   {barber && (
                     <>
-                      <div className={`w-full h-full overflow-hidden rounded-md md:rounded-lg transition-all duration-200 ${
+                      <div className={`w-full h-full overflow-hidden rounded-md md:rounded-lg ${
                         galleryBarbers[selectedBarber]?.originalIndex === barber.originalIndex
-                          ? "ring-2 md:ring-4 ring-[#33FF00] opacity-100"
-                          : "hover:opacity-80 hover:scale-105"
+                          ? "ring-2 md:ring-4 ring-black opacity-100"
+                          : "hover:opacity-80"
                       }`}>
                         <img
                           src={barber.thumbnail}
@@ -695,9 +697,7 @@ export default function Home() {
                       </div>
                       {barberMinPrices[barber.slug] !== undefined && (
                         <span
-                          className={`absolute -top-3 z-10 bg-black/75 text-lime text-xs md:text-sm font-bold px-2 md:px-3 py-1 md:py-1.5 rounded-lg border border-lime/50 backdrop-blur-sm tracking-wide pointer-events-none shadow-md shadow-black/60 ${
-                            Math.floor(index / 3) % 2 === 0 ? "-left-2.5" : "-right-2.5"
-                          }`}
+                          className="absolute -top-3 -left-2.5 z-10 bg-white/75 text-black text-xs md:text-sm font-bold px-2 md:px-3 py-1 md:py-1.5 rounded-lg border border-black/50 backdrop-blur-sm tracking-wide pointer-events-none shadow-md shadow-black/60"
                         >
                           ${barberMinPrices[barber.slug] % 1 === 0
                             ? barberMinPrices[barber.slug]
@@ -706,33 +706,8 @@ export default function Home() {
                       )}
                     </>
                   )}
-
-                  {/* Vertical divider — centered in the column gap */}
-                  {col < 2 && (
-                    <div
-                      className="absolute w-[1px] md:w-[2px] bg-[#33FF00] pointer-events-none"
-                      style={{
-                        right: 'calc(-1 * var(--gx))',
-                        top: isFirstRow ? 'calc(-1 * var(--by))' : 'calc(-1 * var(--gy))',
-                        bottom: isLastRow ? 'calc(-1 * var(--by))' : 'calc(-1 * var(--gy))',
-                      }}
-                    ></div>
-                  )}
-
-                  {/* Horizontal divider — centered in the row gap, bleeding to the outer edges */}
-                  {!isLastRow && (
-                    <div
-                      className="absolute h-[1px] md:h-[2px] bg-[#33FF00] pointer-events-none"
-                      style={{
-                        bottom: 'calc(-1 * var(--gy))',
-                        left: col === 0 ? 'calc(-1 * var(--bx))' : 'calc(-1 * var(--gx))',
-                        right: col === 2 ? 'calc(-1 * var(--bx))' : 'calc(-1 * var(--gx))',
-                      }}
-                    ></div>
-                  )}
                 </div>
-                );
-              })}
+              ))}
             </div>
           </div>
 

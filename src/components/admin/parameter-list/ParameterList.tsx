@@ -31,7 +31,7 @@ export function ParameterList({
         <div className="space-y-4">
             {/* Search Bar */}
             <div className="relative">
-                <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                 <Input
                     placeholder="Search parameters..."
                     value={searchTerm}
@@ -46,20 +46,20 @@ export function ParameterList({
                     <h2 className="text-xl font-bold">
                         {filterCategory === "all" ? "All Parameters" : filterCategory}
                     </h2>
-                    <p className="text-sm text-gray-400">{parameters.length} parameters found</p>
+                    <p className="text-sm text-stone-600">{parameters.length} parameters found</p>
                 </div>
             </div>
 
             {/* Parameters Cards Grid */}
             {isLoading ? (
-                <div className="text-center py-16 text-gray-400">
+                <div className="text-center py-16 text-stone-600">
                     <RefreshCw className="w-8 h-8 mx-auto mb-3 animate-spin" />
                     <p>Loading parameters...</p>
                 </div>
             ) : parameters.length === 0 ? (
                 <Card className="bg-theme-card border-theme-border">
                     <CardContent className="py-16 text-center">
-                        <div className="text-gray-400">
+                        <div className="text-stone-600">
                             <Search className="w-12 h-12 mx-auto mb-3 opacity-50" />
                             <p className="text-lg font-semibold mb-1">No parameters found</p>
                             <p className="text-sm">

@@ -111,7 +111,7 @@ export default function ForgotPassword() {
         <meta name="description" content="Reset your Fadelines account password" />
       </Helmet>
 
-      <section className="min-h-screen bg-[#010401] flex items-center justify-center py-20">
+      <section className="min-h-screen bg-[#f5f5f3] text-black flex items-center justify-center py-20">
         <div className="container mx-auto px-4 max-w-md">
           <Card className="bg-theme-card border-theme-border">
             <CardHeader className="space-y-1 text-center">
@@ -131,12 +131,12 @@ export default function ForgotPassword() {
                         <FormLabel>Phone Number</FormLabel>
                         <FormControl>
                           <div className="relative">
-                            <Phone className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                            <Phone className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                             <Input
                               {...field}
                               type="tel"
                               placeholder="+61 4XX XXX XXX"
-                              className="pl-10 bg-transparent border-stone-700"
+                              className="pl-10 bg-transparent border-black/15"
                             />
                           </div>
                         </FormControl>
@@ -151,7 +151,7 @@ export default function ForgotPassword() {
                   <Button
                     type="submit"
                     disabled={isLoading}
-                    className="w-full bg-[#036901] hover:bg-[#025501]"
+                    className="w-full bg-black hover:bg-stone-800 text-white"
                   >
                     {isLoading ? 'Sending Code...' : 'Send Verification Code'}
                   </Button>
@@ -159,7 +159,7 @@ export default function ForgotPassword() {
                   <div className="text-center space-y-2">
                     <Link
                       to="/"
-                      className="inline-flex items-center gap-1 text-sm text-gray-400 hover:text-white transition-colors"
+                      className="inline-flex items-center gap-1 text-sm text-stone-600 hover:text-black transition-colors"
                     >
                       <ChevronLeft className="w-4 h-4" />
                       Back to Home

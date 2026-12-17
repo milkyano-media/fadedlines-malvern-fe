@@ -148,7 +148,7 @@ const CountrySelect = ({
           type="button"
           variant={"outline"}
           className={cn(
-            "flex gap-1 rounded-e-none rounded-s-md px-3 h-10 border border-theme-border bg-theme-card/50",
+            "flex gap-1 rounded-e-none rounded-s-md px-3 h-10 border border-stone-500 bg-white text-black",
             disabled && "cursor-not-allowed opacity-60"
           )}
           disabled={disabled}

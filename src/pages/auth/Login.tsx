@@ -107,12 +107,12 @@ export default function Login() {
         <meta name="description" content="Sign in to your Fadelines account to manage bookings and track appointments." />
       </Helmet>
 
-      <section className="min-h-screen bg-[#010401] py-20">
+      <section className="min-h-screen bg-[#f5f5f3] text-black py-20">
         <div className="container mx-auto px-4 max-w-md">
           <div className="text-center mb-8">
             <Logo className="w-32 h-auto mx-auto mb-6 opacity-90" />
-            <h1 className="text-3xl font-bold text-white mb-2">Welcome Back</h1>
-            <p className="text-gray-400">
+            <h1 className="text-3xl font-bold text-black mb-2">Welcome Back</h1>
+            <p className="text-stone-600">
               Sign in to book appointments and manage your account
             </p>
           </div>
@@ -130,7 +130,7 @@ export default function Login() {
                         <PhoneInput
                           {...field}
                           value={field.value as RPNInput.Value}
-                          className="bg-stone-950/50 [&_input]:border-stone-600 [&_input]:hover:border-stone-500 [&_input]:focus:border-[#04C600] [&_input]:transition-colors [&_input]:h-10"
+                          className="bg-white [&_input]:border-black/20 [&_input]:hover:border-stone-500 [&_input]:focus:border-black [&_input]:transition-colors [&_input]:h-10"
                         />
                       </FormControl>
                       <FormMessage />
@@ -146,12 +146,12 @@ export default function Login() {
                       <FormLabel>Password</FormLabel>
                       <FormControl>
                         <div className="relative">
-                          <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                          <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                           <Input
                             {...field}
                             type={showPassword ? 'text' : 'password'}
                             placeholder="Enter your password"
-                            className="pl-10 pr-10 bg-transparent border-stone-700"
+                            className="pl-10 pr-10 bg-transparent border-black/15"
                           />
                           <Button
                             type="button"
@@ -161,9 +161,9 @@ export default function Login() {
                             onClick={() => setShowPassword(!showPassword)}
                           >
                             {showPassword ? (
-                              <EyeOff className="h-4 w-4 text-gray-400" />
+                              <EyeOff className="h-4 w-4 text-stone-600" />
                             ) : (
-                              <Eye className="h-4 w-4 text-gray-400" />
+                              <Eye className="h-4 w-4 text-stone-600" />
                             )}
                           </Button>
                         </div>
@@ -176,7 +176,7 @@ export default function Login() {
                 <div className="flex justify-end">
                   <Link
                     to="/forgot-password"
-                    className="text-sm text-gray-400 hover:text-white"
+                    className="text-sm text-stone-600 hover:text-black"
                   >
                     Forgot Password?
                   </Link>
@@ -185,7 +185,7 @@ export default function Login() {
                 <Button
                   type="submit"
                   disabled={isLoading}
-                  className="w-full bg-[#036901] hover:bg-[#025501] py-6 text-lg font-medium"
+                  className="w-full bg-black hover:bg-stone-800 text-white py-6 text-lg font-medium"
                 >
                   {isLoading ? 'Signing In...' : 'Sign In'}
                 </Button>
@@ -193,11 +193,11 @@ export default function Login() {
             </Form>
 
             <div className="mt-6 text-center">
-              <p className="text-gray-400">
+              <p className="text-stone-600">
                 Don't have an account?{' '}
                 <Link
                   to="/register"
-                  className="text-[#04C600] hover:text-[#03A000] font-medium"
+                  className="text-black hover:text-stone-700 underline font-medium"
                 >
                   Create Account
                 </Link>

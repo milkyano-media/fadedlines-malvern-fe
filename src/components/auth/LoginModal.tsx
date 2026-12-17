@@ -151,7 +151,7 @@ export const LoginModal = ({
 
   return (
     <Dialog open={isOpen} onOpenChange={handleOpenChange}>
-      <DialogContent className="sm:max-w-md bg-[#010401] border border-stone-800">
+      <DialogContent className="sm:max-w-md bg-white text-black border border-black/10">
         <DialogHeader className="space-y-4">
           <div className="flex justify-center">
             <Logo className="w-32 h-auto opacity-90" />
@@ -220,7 +220,7 @@ export const LoginModal = ({
             <span className="w-full border-t border-gray-600" />
           </div>
           <div className="relative flex justify-center text-xs uppercase">
-            <span className="bg-[#010401] px-2 text-gray-400">
+            <span className="bg-white px-2 text-stone-600">
               Or continue with
             </span>
           </div>
@@ -277,9 +277,9 @@ export const LoginModal = ({
                         onClick={() => setShowPassword(!showPassword)}
                       >
                         {showPassword ? (
-                          <EyeOff className="h-4 w-4 text-gray-400" />
+                          <EyeOff className="h-4 w-4 text-stone-600" />
                         ) : (
-                          <Eye className="h-4 w-4 text-gray-400" />
+                          <Eye className="h-4 w-4 text-stone-600" />
                         )}
                       </Button>
                     </div>
@@ -294,7 +294,7 @@ export const LoginModal = ({
                 type="button"
                 variant="link"
                 onClick={onForgotPassword}
-                className="text-sm text-gray-400 hover:text-white p-0"
+                className="text-sm text-stone-600 hover:text-black p-0"
               >
                 Forgot Password?
               </Button>
@@ -303,17 +303,17 @@ export const LoginModal = ({
             <Button
               type="submit"
               disabled={isLoading}
-              className="w-full bg-[#036901] hover:bg-[#025501]"
+              className="w-full bg-black hover:bg-stone-800 text-white"
             >
               {isLoading ? "Logging in..." : "Login"}
             </Button>
 
             <div className="mt-4 text-center">
-              <p className="text-sm text-gray-400">
+              <p className="text-sm text-stone-600">
                 Don't have an account?{" "}
                 <a
                   href="/register"
-                  className="text-[#04C600] hover:text-[#03A000] font-medium"
+                  className="text-black hover:text-stone-700 underline font-medium"
                   onClick={(e) => {
                     e.preventDefault();
                     onClose();

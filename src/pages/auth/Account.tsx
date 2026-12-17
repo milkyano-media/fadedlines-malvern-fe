@@ -97,11 +97,11 @@ export default function Account() {
         <meta name="description" content="Manage your Fadelines account, view booking history, and update your profile." />
       </Helmet>
 
-      <section className="min-h-screen bg-[#010401] py-20">
+      <section className="min-h-screen bg-[#f5f5f3] text-black py-20">
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="mb-8">
-            <h1 className="text-3xl font-bold text-white mb-2">My Account</h1>
-            <p className="text-gray-400">Manage your profile and booking preferences</p>
+            <h1 className="text-3xl font-bold text-black mb-2">My Account</h1>
+            <p className="text-stone-600">Manage your profile and booking preferences</p>
           </div>
 
           <Tabs defaultValue="profile" className="space-y-6">
@@ -131,10 +131,10 @@ export default function Account() {
                               <FormLabel>First Name</FormLabel>
                               <FormControl>
                                 <div className="relative">
-                                  <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                                  <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                                   <Input
                                     {...field}
-                                    className="pl-10 bg-transparent border-stone-700"
+                                    className="pl-10 bg-transparent border-black/15"
                                   />
                                 </div>
                               </FormControl>
@@ -151,10 +151,10 @@ export default function Account() {
                               <FormLabel>Last Name</FormLabel>
                               <FormControl>
                                 <div className="relative">
-                                  <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                                  <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                                   <Input
                                     {...field}
-                                    className="pl-10 bg-transparent border-stone-700"
+                                    className="pl-10 bg-transparent border-black/15"
                                   />
                                 </div>
                               </FormControl>
@@ -172,11 +172,11 @@ export default function Account() {
                             <FormLabel>Email Address</FormLabel>
                             <FormControl>
                               <div className="relative">
-                                <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                                <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                                 <Input
                                   {...field}
                                   type="email"
-                                  className="pl-10 bg-transparent border-stone-700"
+                                  className="pl-10 bg-transparent border-black/15"
                                 />
                               </div>
                             </FormControl>
@@ -186,11 +186,11 @@ export default function Account() {
                       />
 
                       <div className="bg-theme-card rounded-lg p-4">
-                        <div className="flex items-center gap-3 text-gray-400">
+                        <div className="flex items-center gap-3 text-stone-600">
                           <Phone className="w-4 h-4" />
                           <div>
                             <p className="text-sm font-medium">Phone Number</p>
-                            <p className="text-white">{user?.phoneNumber}</p>
+                            <p className="text-black">{user?.phoneNumber}</p>
                           </div>
                         </div>
                       </div>
@@ -198,7 +198,7 @@ export default function Account() {
                       <Button
                         type="submit"
                         disabled={isLoading}
-                        className="bg-[#036901] hover:bg-[#025501]"
+                        className="bg-black hover:bg-stone-800 text-white"
                       >
                         {isLoading ? 'Updating...' : 'Update Profile'}
                       </Button>
@@ -218,7 +218,7 @@ export default function Account() {
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <div className="text-center py-12 text-gray-400">
+                  <div className="text-center py-12 text-stone-600">
                     <Calendar className="w-12 h-12 mx-auto mb-4 opacity-50" />
                     <p>No bookings yet</p>
                     <p className="text-sm mt-2">Your booking history will appear here</p>
@@ -238,7 +238,7 @@ export default function Account() {
                 <CardContent className="space-y-4">
                   <Button
                     variant="outline"
-                    className="w-full justify-start border-stone-700"
+                    className="w-full justify-start border-black/15"
                     disabled
                   >
                     <Lock className="w-4 h-4 mr-2" />

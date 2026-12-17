@@ -297,9 +297,9 @@ export default function VerifyOTP() {
           </title>
         </Helmet>
         
-        <section className="min-h-screen bg-[#010401] py-12 md:py-20 flex items-center justify-center">
+        <section className="min-h-screen bg-[#f5f5f3] text-black py-12 md:py-20 flex items-center justify-center">
           <div className="container mx-auto px-4 max-w-lg">
-            <div className="bg-stone-900/50 backdrop-blur-sm border border-stone-700/50 rounded-2xl p-8 shadow-2xl text-center">
+            <div className="bg-white border border-black/10 shadow-[0_12px_36px_rgba(0,0,0,0.05)] rounded-2xl p-8 shadow-2xl text-center">
               <div className="flex justify-center mb-6">
                 <CheckCircle className="w-20 h-20 text-green-500" />
               </div>
@@ -308,7 +308,7 @@ export default function VerifyOTP() {
                 {isAlreadyVerified ? "Already Verified!" : isForgotPassword ? "Phone Verified!" : "Account Verified!"}
               </h1>
               
-              <p className="text-gray-400 mb-6">
+              <p className="text-stone-600 mb-6">
                 {isAlreadyVerified
                   ? "Your phone number is already verified. No need to verify again."
                   : isForgotPassword
@@ -339,21 +339,21 @@ export default function VerifyOTP() {
         />
       </Helmet>
 
-      <section className="min-h-screen bg-[#010401] py-12 md:py-20">
+      <section className="min-h-screen bg-[#f5f5f3] text-black py-12 md:py-20">
         <div className="container mx-auto px-4 max-w-lg">
           <div className="text-center mb-6">
             <div className="flex justify-center mb-4">
               <Logo className="w-32 h-auto opacity-90" />
             </div>
-            <h1 className="text-3xl font-bold text-white mb-2">
+            <h1 className="text-3xl font-bold text-black mb-2">
               {isForgotPassword ? "Reset Password" : "Verify Your Phone"}
             </h1>
-            <p className="text-gray-400 text-sm">
+            <p className="text-stone-600 text-sm">
               We've sent a verification code to {phoneNumber}
             </p>
           </div>
 
-          <div className="bg-stone-900/50 backdrop-blur-sm border border-stone-700/50 rounded-2xl p-6 shadow-2xl">
+          <div className="bg-white border border-black/10 shadow-[0_12px_36px_rgba(0,0,0,0.05)] rounded-2xl p-6 shadow-2xl">
             <Form {...form}>
               <form
                 onSubmit={form.handleSubmit(onSubmit)}
@@ -364,7 +364,7 @@ export default function VerifyOTP() {
                   name="otp_code"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel className="text-xs uppercase tracking-wider text-stone-300">
+                      <FormLabel className="text-xs uppercase tracking-wider text-stone-700">
                         Verification Code
                       </FormLabel>
                       <FormControl>
@@ -374,12 +374,12 @@ export default function VerifyOTP() {
                           inputMode="numeric"
                           maxLength={6}
                           placeholder="000000"
-                          className="bg-stone-950/50 border-stone-600 hover:border-stone-500 focus:border-[#04C600] transition-colors text-center text-2xl tracking-widest"
+                          className="bg-white border-black/20 hover:border-stone-500 focus:border-black transition-colors text-center text-2xl tracking-widest"
                           autoComplete="one-time-code"
                           autoFocus
                         />
                       </FormControl>
-                      <FormDescription className="text-gray-400">
+                      <FormDescription className="text-stone-600">
                         Enter the 6-digit code sent to your phone
                       </FormDescription>
                       <FormMessage />
@@ -393,12 +393,12 @@ export default function VerifyOTP() {
                       type="button"
                       variant="link"
                       onClick={handleResend}
-                      className="text-sm text-gray-400 hover:text-white"
+                      className="text-sm text-stone-600 hover:text-black"
                     >
                       Resend Code
                     </Button>
                   ) : (
-                    <p className="text-sm text-gray-400">
+                    <p className="text-sm text-stone-600">
                       Resend code in {resendTimer}s
                     </p>
                   )}
@@ -407,7 +407,7 @@ export default function VerifyOTP() {
                 <Button
                   type="submit"
                   disabled={isLoading}
-                  className="w-full bg-[#04C600] hover:bg-[#03A000] py-3 text-base font-medium text-black transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] shadow-lg hover:shadow-xl"
+                  className="w-full bg-black hover:bg-stone-800 text-white py-3 text-base font-medium text-white transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] shadow-lg hover:shadow-xl"
                 >
                   {isLoading ? "Verifying..." : "Verify"}
                 </Button>
@@ -416,7 +416,7 @@ export default function VerifyOTP() {
                   <button
                     type="button"
                     onClick={(e) => handleWrongNumber(e)}
-                    className="text-sm text-gray-400 hover:text-gray-300 underline"
+                    className="text-sm text-stone-600 hover:text-stone-700 underline"
                   >
                     Wrong phone number?
                   </button>
@@ -430,7 +430,7 @@ export default function VerifyOTP() {
               Having trouble?{" "}
               <a
                 href="/contact"
-                className="underline hover:text-gray-300"
+                className="underline hover:text-stone-700"
               >
                 Contact Support
               </a>

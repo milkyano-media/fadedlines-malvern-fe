@@ -151,16 +151,16 @@ export default function Register() {
                 />
             </Helmet>
 
-            <section className="min-h-screen bg-[#010401] py-12 md:py-20">
+            <section className="min-h-screen bg-[#f5f5f3] text-black py-12 md:py-20">
                 <div className="container mx-auto px-4 max-w-lg">
                     <div className="text-center mb-6">
-                        <h1 className="text-3xl font-bold text-white mb-2 mt-4 pt-8 md:pt-0">Create Your Account</h1>
-                        <p className="text-gray-400 text-sm">
+                        <h1 className="text-3xl font-bold text-black mb-2 mt-4 pt-8 md:pt-0">Create Your Account</h1>
+                        <p className="text-stone-600 text-sm">
                             Save time on future bookings and track your appointments
                         </p>
                     </div>
 
-                    <div className="bg-theme-card/50 backdrop-blur-sm border border-stone-700/50 rounded-2xl p-6 shadow-2xl">
+                    <div className="bg-theme-card/50 backdrop-blur-sm border border-black/15/50 rounded-2xl p-6 shadow-2xl">
                         {/* OAuth Buttons - controlled by feature flags */}
 
                         <div className="mb-3 space-y-3">
@@ -213,7 +213,7 @@ export default function Register() {
 
                         <div className="relative">
                             <div className="absolute inset-0 flex items-center">
-                                <span className="w-full border-t border-stone-600" />
+                                <span className="w-full border-t border-black/20" />
                             </div>
                             <div className="relative flex justify-center text-xs uppercase">
                                 <span className="bg-theme-card/50 px-2 text-stone-400">Or register with email</span>
@@ -228,16 +228,16 @@ export default function Register() {
                                         name="given_name"
                                         render={({ field }) => (
                                             <FormItem>
-                                                <FormLabel className="text-xs uppercase tracking-wider text-stone-300">
+                                                <FormLabel className="text-xs uppercase tracking-wider text-stone-700">
                                                     First Name
                                                 </FormLabel>
                                                 <FormControl>
                                                     <div className="relative">
-                                                        <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                                                        <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                                                         <Input
                                                             {...field}
                                                             placeholder="John"
-                                                            className="pl-10 bg-stone-950/50 border-stone-600 hover:border-stone-500 focus:border-[#04C600] transition-colors"
+                                                            className="pl-10 bg-white border-black/20 hover:border-stone-500 focus:border-black transition-colors"
                                                         />
                                                     </div>
                                                 </FormControl>
@@ -251,16 +251,16 @@ export default function Register() {
                                         name="family_name"
                                         render={({ field }) => (
                                             <FormItem>
-                                                <FormLabel className="text-xs uppercase tracking-wider text-stone-300">
+                                                <FormLabel className="text-xs uppercase tracking-wider text-stone-700">
                                                     Last Name
                                                 </FormLabel>
                                                 <FormControl>
                                                     <div className="relative">
-                                                        <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                                                        <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                                                         <Input
                                                             {...field}
                                                             placeholder="Doe"
-                                                            className="pl-10 bg-stone-950/50 border-stone-600 hover:border-stone-500 focus:border-[#04C600] transition-colors"
+                                                            className="pl-10 bg-white border-black/20 hover:border-stone-500 focus:border-black transition-colors"
                                                         />
                                                     </div>
                                                 </FormControl>
@@ -275,17 +275,17 @@ export default function Register() {
                                     name="email_address"
                                     render={({ field }) => (
                                         <FormItem>
-                                            <FormLabel className="text-xs uppercase tracking-wider text-stone-300">
+                                            <FormLabel className="text-xs uppercase tracking-wider text-stone-700">
                                                 Email Address
                                             </FormLabel>
                                             <FormControl>
                                                 <div className="relative">
-                                                    <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                                                    <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                                                     <Input
                                                         {...field}
                                                         type="email"
                                                         placeholder="john.doe@example.com"
-                                                        className="pl-10 bg-stone-950/50 border-stone-600 hover:border-stone-500 focus:border-[#04C600] transition-colors"
+                                                        className="pl-10 bg-white border-black/20 hover:border-stone-500 focus:border-black transition-colors"
                                                     />
                                                 </div>
                                             </FormControl>
@@ -299,14 +299,14 @@ export default function Register() {
                                     name="phone_number"
                                     render={({ field }) => (
                                         <FormItem>
-                                            <FormLabel className="text-xs uppercase tracking-wider text-stone-300">
+                                            <FormLabel className="text-xs uppercase tracking-wider text-stone-700">
                                                 Phone Number
                                             </FormLabel>
                                             <FormControl>
                                                 <PhoneInput
                                                     {...field}
                                                     value={field.value as RPNInput.Value}
-                                                    className="bg-stone-950/50 [&_input]:border-stone-600 [&_input]:hover:border-stone-500 [&_input]:focus:border-[#04C600] [&_input]:transition-colors [&_input]:h-10"
+                                                    className="bg-white [&_input]:border-black/20 [&_input]:hover:border-stone-500 [&_input]:focus:border-black [&_input]:transition-colors [&_input]:h-10"
                                                 />
                                             </FormControl>
                                             <FormMessage />
@@ -319,17 +319,17 @@ export default function Register() {
                                     name="password"
                                     render={({ field }) => (
                                         <FormItem>
-                                            <FormLabel className="text-xs uppercase tracking-wider text-stone-300">
+                                            <FormLabel className="text-xs uppercase tracking-wider text-stone-700">
                                                 Password
                                             </FormLabel>
                                             <FormControl>
                                                 <div className="relative">
-                                                    <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                                                    <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                                                     <Input
                                                         {...field}
                                                         type={showPassword ? "text" : "password"}
                                                         placeholder="Create a strong password"
-                                                        className="pl-10 pr-10 bg-stone-950/50 border-stone-600 hover:border-stone-500 focus:border-[#04C600] transition-colors"
+                                                        className="pl-10 pr-10 bg-white border-black/20 hover:border-stone-500 focus:border-black transition-colors"
                                                     />
                                                     <Button
                                                         type="button"
@@ -339,9 +339,9 @@ export default function Register() {
                                                         onClick={() => setShowPassword(!showPassword)}
                                                     >
                                                         {showPassword ? (
-                                                            <EyeOff className="h-4 w-4 text-gray-400" />
+                                                            <EyeOff className="h-4 w-4 text-stone-600" />
                                                         ) : (
-                                                            <Eye className="h-4 w-4 text-gray-400" />
+                                                            <Eye className="h-4 w-4 text-stone-600" />
                                                         )}
                                                     </Button>
                                                 </div>
@@ -356,17 +356,17 @@ export default function Register() {
                                     name="confirmPassword"
                                     render={({ field }) => (
                                         <FormItem>
-                                            <FormLabel className="text-xs uppercase tracking-wider text-stone-300">
+                                            <FormLabel className="text-xs uppercase tracking-wider text-stone-700">
                                                 Confirm Password
                                             </FormLabel>
                                             <FormControl>
                                                 <div className="relative">
-                                                    <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                                                    <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                                                     <Input
                                                         {...field}
                                                         type={showConfirmPassword ? "text" : "password"}
                                                         placeholder="Confirm your password"
-                                                        className="pl-10 pr-10 bg-stone-950/50 border-stone-600 hover:border-stone-500 focus:border-[#04C600] transition-colors"
+                                                        className="pl-10 pr-10 bg-white border-black/20 hover:border-stone-500 focus:border-black transition-colors"
                                                     />
                                                     <Button
                                                         type="button"
@@ -376,9 +376,9 @@ export default function Register() {
                                                         onClick={() => setShowConfirmPassword(!showConfirmPassword)}
                                                     >
                                                         {showConfirmPassword ? (
-                                                            <EyeOff className="h-4 w-4 text-gray-400" />
+                                                            <EyeOff className="h-4 w-4 text-stone-600" />
                                                         ) : (
-                                                            <Eye className="h-4 w-4 text-gray-400" />
+                                                            <Eye className="h-4 w-4 text-stone-600" />
                                                         )}
                                                     </Button>
                                                 </div>
@@ -391,7 +391,7 @@ export default function Register() {
                                 <Button
                                     type="submit"
                                     disabled={isLoading}
-                                    className="w-full bg-[#04C600] hover:bg-[#03A000] py-3 text-base font-medium text-black transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] shadow-lg hover:shadow-xl"
+                                    className="w-full bg-black hover:bg-stone-800 text-white py-3 text-base font-medium text-white transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] shadow-lg hover:shadow-xl"
                                 >
                                     {isLoading ? "Creating Account..." : "Create Account"}
                                 </Button>
@@ -399,11 +399,11 @@ export default function Register() {
                         </Form>
 
                         <div className="mt-6 pt-6 border-t border-theme-border text-center">
-                            <p className="text-gray-400">
+                            <p className="text-stone-600">
                                 Already have an account?{" "}
                                 <button
                                     type="button"
-                                    className="text-[#04C600] hover:text-[#03A000] font-medium transition-colors"
+                                    className="text-black hover:text-stone-700 underline font-medium transition-colors"
                                     onClick={() => setShowLoginModal(true)}
                                 >
                                     Sign In
@@ -415,7 +415,7 @@ export default function Register() {
                     <div className="mt-8 text-center">
                         <p className="text-sm text-gray-500">
                             By creating an account, you agree to our{" "}
-                            <Link to="/privacy-policy" className="underline hover:text-gray-300">
+                            <Link to="/privacy-policy" className="underline hover:text-stone-700">
                                 Privacy Policy
                             </Link>
                         </p>

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
-import Logo from "@/assets/web/icons/logo.svg";
+import Logo from "@/assets/web/icons/new-logo.svg";
 import Instagram from "@/assets/web/icons/Instagram.svg";
 import Tiktok from "@/assets/web/icons/Tiktok.svg";
 import Maps from "@/assets/web/icons/Maps.svg";
@@ -48,7 +48,7 @@ const WebFooter: React.FC = () => {
                         <img
                             src={Logo}
                             alt="barber shop faded lines"
-                            className="w-[20rem] h-auto"
+                            className="w-full max-w-[26rem] h-auto"
                         />
                         <div className="flex flex-col gap-4 relative z-[99999999]">
                             <h4 className="text-sm font-poppins font-medium">Visit us on:</h4>
@@ -60,13 +60,13 @@ const WebFooter: React.FC = () => {
                                         rel="noopener noreferrer"
                                         className="transition-all duration-300 hover:scale-110"
                                         style={{
-                                            filter: 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))'
+                                            filter: 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))'
                                         }}
                                         onMouseEnter={(e) => {
-                                            e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(255, 255, 255, 0.9)) drop-shadow(0 0 25px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 40px rgba(255, 255, 255, 0.3))';
+                                            e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(0, 0, 0, 0.28)) drop-shadow(0 0 25px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 40px rgba(0, 0, 0, 0.09))';
                                         }}
                                         onMouseLeave={(e) => {
-                                            e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))';
+                                            e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))';
                                         }}
                                     >
                                         <img alt="Instagram" src={Instagram} className="w-12 h-auto" />
@@ -80,13 +80,13 @@ const WebFooter: React.FC = () => {
                                         rel="noopener noreferrer"
                                         className="transition-all duration-300 hover:scale-110"
                                         style={{
-                                            filter: 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))'
+                                            filter: 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))'
                                         }}
                                         onMouseEnter={(e) => {
-                                            e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(255, 255, 255, 0.9)) drop-shadow(0 0 25px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 40px rgba(255, 255, 255, 0.3))';
+                                            e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(0, 0, 0, 0.28)) drop-shadow(0 0 25px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 40px rgba(0, 0, 0, 0.09))';
                                         }}
                                         onMouseLeave={(e) => {
-                                            e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))';
+                                            e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))';
                                         }}
                                     >
                                         <img alt="TikTok" src={Tiktok} className="w-12 h-auto" />
@@ -100,13 +100,13 @@ const WebFooter: React.FC = () => {
                                         rel="noopener noreferrer"
                                         className="transition-all duration-300 hover:scale-110"
                                         style={{
-                                            filter: 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))'
+                                            filter: 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))'
                                         }}
                                         onMouseEnter={(e) => {
-                                            e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(255, 255, 255, 0.9)) drop-shadow(0 0 25px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 40px rgba(255, 255, 255, 0.3))';
+                                            e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(0, 0, 0, 0.28)) drop-shadow(0 0 25px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 40px rgba(0, 0, 0, 0.09))';
                                         }}
                                         onMouseLeave={(e) => {
-                                            e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))';
+                                            e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))';
                                         }}
                                     >
                                         <img alt="Google Maps" src={Maps} className="w-12 h-auto" />
@@ -120,13 +120,13 @@ const WebFooter: React.FC = () => {
                                         rel="noopener noreferrer"
                                         className="transition-all duration-300 hover:scale-110"
                                         style={{
-                                            filter: 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))'
+                                            filter: 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))'
                                         }}
                                         onMouseEnter={(e) => {
-                                            e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(255, 255, 255, 0.9)) drop-shadow(0 0 25px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 40px rgba(255, 255, 255, 0.3))';
+                                            e.currentTarget.style.filter = 'drop-shadow(0 0 15px rgba(0, 0, 0, 0.28)) drop-shadow(0 0 25px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 40px rgba(0, 0, 0, 0.09))';
                                         }}
                                         onMouseLeave={(e) => {
-                                            e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(255, 255, 255, 0.6)) drop-shadow(0 0 20px rgba(255, 255, 255, 0.4)) drop-shadow(0 0 30px rgba(255, 255, 255, 0.2))';
+                                            e.currentTarget.style.filter = 'drop-shadow(0 0 10px rgba(0, 0, 0, 0.18)) drop-shadow(0 0 20px rgba(0, 0, 0, 0.12)) drop-shadow(0 0 30px rgba(0, 0, 0, 0.06))';
                                         }}
                                     >
                                         <img alt="Google Review" src={GoogleReview} className="w-12 h-auto" />
@@ -137,57 +137,57 @@ const WebFooter: React.FC = () => {
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 w-full md:w-2/3 mx-auto gap-4 md:gap-0 text-sm mr-6">
                         <div className="flex flex-col gap-4 relative z-40">
-                            <h3 className="text-[#33FF00]">Pages</h3>
-                            <ul className="flex flex-col font-light gap-2 text-stone-400">
+                            <h3 className="text-black">Pages</h3>
+                            <ul className="flex flex-col font-light gap-2 text-stone-600">
                                 <li>
-                                    <Link to="/" className="hover:text-white">
+                                    <Link to="/" className="hover:text-black">
                                         HOME
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link to="/gallery" className="hover:text-white">
+                                    <Link to="/gallery" className="hover:text-black">
                                         GALLERY
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link to="/about-us" className="hover:text-white">
+                                    <Link to="/about-us" className="hover:text-black">
                                         ABOUT US
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link to="/careers" className="hover:text-white">
+                                    <Link to="/careers" className="hover:text-black">
                                         CAREERS
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link to="/contact" className="hover:text-white">
+                                    <Link to="/contact" className="hover:text-black">
                                         CONTACT US
                                     </Link>
                                 </li>
                             </ul>
                         </div>
                         <div className="col-span-2">
-                            <h3 className="text-[#33FF00] mb-4">Address</h3>
-                            <ul className="flex flex-col font-light gap-2 text-stone-400 mb-10">
+                            <h3 className="text-black mb-4">Address</h3>
+                            <ul className="flex flex-col font-light gap-2 text-stone-600 mb-10">
                                 <li>
                                     <Link
                                         to={googleAddressParameter}
                                         target="_blank"
-                                        className="hover:text-white"
+                                        className="hover:text-black"
                                     >
                                         {addressParameter}
                                     </Link>
                                 </li>
                             </ul>
-                            <h3 className="text-[#33FF00] mb-4">Hours</h3>
-                            <ul className="flex flex-col font-light gap-2 text-stone-400">
+                            <h3 className="text-black mb-4">Hours</h3>
+                            <ul className="flex flex-col font-light gap-2 text-stone-600">
                                 {openingHours &&
                                     openingHours.map((oh) => (
                                         <li key={oh.day}>
                                             <Link
                                                 to={googleAddressParameter}
                                                 target="_blank"
-                                                className="hover:text-white"
+                                                className="hover:text-black"
                                             >
                                                 {oh.day} {oh.hour}
                                             </Link>

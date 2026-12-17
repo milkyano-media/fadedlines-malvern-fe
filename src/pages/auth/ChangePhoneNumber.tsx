@@ -150,23 +150,23 @@ export default function ChangePhoneNumber() {
         />
       </Helmet>
 
-      <section className="min-h-screen bg-[#010401] py-12 md:py-20">
+      <section className="min-h-screen bg-[#f5f5f3] text-black py-12 md:py-20">
         <div className="container mx-auto px-4 max-w-lg">
           <div className="text-center mb-6">
-            <h1 className="text-3xl font-bold text-white mb-2 mt-4 pt-8 md:pt-0">
+            <h1 className="text-3xl font-bold text-black mb-2 mt-4 pt-8 md:pt-0">
               Change Phone Number
             </h1>
-            <p className="text-gray-400 text-sm">
+            <p className="text-stone-600 text-sm">
               Enter a new phone number to receive your verification code
             </p>
           </div>
 
-          <div className="bg-stone-900/50 backdrop-blur-sm border border-stone-700/50 rounded-2xl p-6 shadow-2xl">
+          <div className="bg-white border border-black/10 shadow-[0_12px_36px_rgba(0,0,0,0.05)] rounded-2xl p-6 shadow-2xl">
             <div className="mb-6 text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 bg-stone-800/50 rounded-full mb-4">
-                <Phone className="w-8 h-8 text-[#04C600]" />
+                <Phone className="w-8 h-8 text-black" />
               </div>
-              <p className="text-sm text-gray-400">
+              <p className="text-sm text-stone-600">
                 Current number: <span className="text-white font-medium">{currentPhoneNumber}</span>
               </p>
             </div>
@@ -184,7 +184,7 @@ export default function ChangePhoneNumber() {
                           {...field}
                           type="text"
                           placeholder="Enter your phone number"
-                          className="bg-stone-950/50 border-stone-600 hover:border-stone-500 focus:border-[#04C600] transition-colors"
+                          className="bg-white border-black/20 hover:border-stone-500 focus:border-black transition-colors"
                           autoFocus
                         />
                       </FormControl>
@@ -197,7 +197,7 @@ export default function ChangePhoneNumber() {
                 />
 
                 {resendTimer > 0 && (
-                  <p className="text-sm text-gray-400 text-center">
+                  <p className="text-sm text-stone-600 text-center">
                     Please wait {resendTimer}s before sending another OTP
                   </p>
                 )}
@@ -205,7 +205,7 @@ export default function ChangePhoneNumber() {
                 <Button
                   type="submit"
                   disabled={isLoading || !canSubmit}
-                  className="w-full bg-[#04C600] hover:bg-[#03A000] py-3 text-base font-medium text-black transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] shadow-lg hover:shadow-xl"
+                  className="w-full bg-black hover:bg-stone-800 text-white py-3 text-base font-medium text-white transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] shadow-lg hover:shadow-xl"
                 >
                   {isLoading ? 'Sending...' : 'Send OTP to New Number'}
                 </Button>
@@ -214,7 +214,7 @@ export default function ChangePhoneNumber() {
                   <button
                     type="button"
                     onClick={handleCancel}
-                    className="text-sm text-gray-400 hover:text-gray-300 underline"
+                    className="text-sm text-stone-600 hover:text-stone-700 underline"
                   >
                     Cancel and go back
                   </button>
@@ -228,7 +228,7 @@ export default function ChangePhoneNumber() {
               Having trouble?{" "}
               <a
                 href="/contact"
-                className="underline hover:text-gray-300"
+                className="underline hover:text-stone-700"
               >
                 Contact Support
               </a>

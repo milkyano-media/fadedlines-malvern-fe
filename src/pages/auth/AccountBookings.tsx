@@ -12,7 +12,7 @@ export default function AccountBookings() {
   const bookings = [];
 
   return (
-    <Card className="bg-[#0a0a0a] border-stone-800">
+    <Card className="bg-white text-black border-black/10">
       <CardHeader>
         <CardTitle>Booking History</CardTitle>
         <CardDescription>
@@ -25,7 +25,7 @@ export default function AccountBookings() {
             {/* Booking list would go here */}
           </div>
         ) : (
-          <div className="text-center py-12 text-gray-400">
+          <div className="text-center py-12 text-stone-600">
             <Calendar className="w-12 h-12 mx-auto mb-4 opacity-50" />
             <p>No bookings yet</p>
             <p className="text-sm mt-2">Your booking history will appear here</p>

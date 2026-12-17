@@ -119,7 +119,7 @@ export function EditParameterDialog({ isOpen, onClose, parameter, onSuccess }: E
 
     return (
         <Dialog open={isOpen} onOpenChange={handleClose}>
-            <DialogContent className="bg-theme-card border-theme-border text-white max-w-2xl max-h-[85vh] flex flex-col p-0">
+            <DialogContent className="bg-white border-black/10 text-black max-w-2xl max-h-[85vh] flex flex-col p-0">
                 <DialogHeader className="px-6 pt-6 pb-4 border-b border-theme-border flex-shrink-0">
                     <DialogTitle>{parameter ? "Edit Parameter" : "Create New Parameter"}</DialogTitle>
                     <DialogDescription>

@@ -561,7 +561,7 @@ END:VCALENDAR`,
   }
 
   return (
-    <section className='relative bg-[#010401] flex flex-col p-4 py-32 items-center md:items-start justify-center z-30 md:px-40 min-h-screen gap-0'>
+    <section className='relative bg-[#f5f5f3] text-black flex flex-col p-4 pt-28 pb-20 items-center md:items-start justify-center z-30 md:px-16 lg:px-32 min-h-screen gap-0'>
       <div className='flex flex-col justify-center items-center absolute left-6 top-6'>
         <Link to={'/home'}>
           <Logo className='w-48 md:w-[12rem] h-auto opacity-90 ' />
@@ -600,23 +600,23 @@ END:VCALENDAR`,
 
       {/* Cancel Confirmation Dialog */}
       <AlertDialog open={cancelDialog} onOpenChange={setCancelDialog}>
-        <AlertDialogContent className="bg-[#010401] border border-stone-400">
+        <AlertDialogContent className="bg-white border border-black/10 text-black">
           <AlertDialogHeader>
-            <AlertDialogTitle className='text-center text-stone-200 text-xl'>
+            <AlertDialogTitle className='text-center text-black text-xl'>
               Cancel Appointment
             </AlertDialogTitle>
             <AlertDialogDescription>
               <div className='w-full h-full flex justify-center items-center text-lg py-6 text-center mx-auto'>
-                <h4 className='text-stone-300'>
+                <h4 className='text-stone-700'>
                   Are you sure you want to cancel your appointment? This action cannot be undone.
                 </h4>
               </div>
             </AlertDialogDescription>
           </AlertDialogHeader>
-          <AlertDialogFooter className='flex sm:justify-center sm:items-center w-full gap-4 pt-4 border-t border-stone-600'>
+          <AlertDialogFooter className='flex sm:justify-center sm:items-center w-full gap-4 pt-4 border-t border-black/10'>
             <AlertDialogCancel 
               disabled={isProcessing}
-              className='bg-transparent text-stone-300 border-stone-500 hover:bg-stone-700 hover:text-stone-200'
+              className='bg-transparent text-black border-black/20 hover:bg-stone-100 hover:text-black'
             >
               Keep Appointment
             </AlertDialogCancel>
@@ -634,30 +634,30 @@ END:VCALENDAR`,
 
       {/* Reschedule Dialog */}
       <AlertDialog open={rescheduleDialog} onOpenChange={setRescheduleDialog}>
-        <AlertDialogContent className="max-w-4xl max-h-[85vh] overflow-y-auto bg-[#010401] border border-stone-400">
+        <AlertDialogContent className="max-w-4xl max-h-[85vh] overflow-y-auto bg-white border border-black/10 text-black">
           <AlertDialogHeader>
-            <AlertDialogTitle className='text-center text-stone-200 text-xl'>
+            <AlertDialogTitle className='text-center text-black text-xl'>
               Reschedule Appointment
             </AlertDialogTitle>
             <AlertDialogDescription asChild>
-              <div className='w-full flex flex-col gap-6 py-6 text-stone-300'>
+              <div className='w-full flex flex-col gap-6 py-6 text-stone-700'>
                 
                 {isLoadingSlots ? (
                   <div className='flex justify-center items-center py-12'>
                     <div className='text-center'>
-                      <div className='animate-spin rounded-full h-12 w-12 border-b-2 border-green-500 mx-auto mb-4'></div>
-                      <p className='text-stone-400 text-lg'>Loading available dates and times...</p>
+                      <div className='animate-spin rounded-full h-12 w-12 border-b-2 border-black mx-auto mb-4'></div>
+                      <p className='text-stone-600 text-lg'>Loading available dates and times...</p>
                     </div>
                   </div>
                 ) : (
                   <div className='grid grid-cols-1 lg:grid-cols-2 gap-8'>
                     {/* Calendar Section */}
                     <div className='space-y-4'>
-                      <h3 className='text-stone-200 font-medium text-lg text-center'>Select New Date</h3>
+                      <h3 className='text-black font-medium text-lg text-center'>Select New Date</h3>
                       <div className='flex justify-center'>
                         <Calendar
                           mode="single"
-                          className="rounded-md border-none p-0 text-stone-200"
+                          className="rounded-md border-none p-0 text-black"
                           selected={selectedDate}
                           onSelect={handleDateSelect}
                           fromDate={new Date()}
@@ -667,8 +667,8 @@ END:VCALENDAR`,
                           }}
                           modifiersStyles={{
                             available: { 
-                              backgroundColor: 'rgba(3, 105, 1, 0.2)',
-                              color: '#42FF00'
+                              backgroundColor: 'rgba(0, 0, 0, 0.08)',
+                              color: '#111111'
                             }
                           }}
                         />
@@ -677,19 +677,19 @@ END:VCALENDAR`,
 
                     {/* Time Selection Section */}
                     <div className='space-y-4'>
-                      <h3 className='text-stone-200 font-medium text-lg text-center'>
+                      <h3 className='text-black font-medium text-lg text-center'>
                         {selectedDate ? format(selectedDate, "EEEE, MMMM d") : "Select a date first"}
                       </h3>
                       
                       {selectedDate ? (
                         availableSlots.length === 0 ? (
-                          <p className='text-center text-stone-400 py-8'>No available times for this date.</p>
+                          <p className='text-center text-stone-500 py-8'>No available times for this date.</p>
                         ) : (
                           <div className='space-y-6 max-h-80 overflow-y-auto pr-2'>
                             {groupSlotsByTimeOfDay().map(timeOfDay => (
                               timeOfDay.appointments.length > 0 && (
                                 <div key={timeOfDay.title} className='space-y-3'>
-                                  <h4 className='text-stone-300 font-medium'>{timeOfDay.title}</h4>
+                                  <h4 className='text-stone-700 font-medium'>{timeOfDay.title}</h4>
                                   <div className='flex gap-2 flex-wrap'>
                                     {timeOfDay.appointments.map((appointment, index) => (
                                       <Button
@@ -698,8 +698,8 @@ END:VCALENDAR`,
                                         className={`
                                           text-xs h-fit py-2 px-3 rounded transition-all
                                           ${selectedNewSlot === appointment.start_at 
-                                            ? 'bg-[#036901] text-stone-50 border-[#036901]' 
-                                            : 'bg-transparent text-stone-300 border-stone-500 hover:bg-[#036901] hover:text-stone-50 hover:border-[#036901]'
+                                            ? 'bg-black text-white border-black' 
+                                            : 'bg-transparent text-black border-black/20 hover:bg-black hover:text-white hover:border-black'
                                           }
                                         `}
                                         onClick={() => setSelectedNewSlot(appointment.start_at)}
@@ -714,7 +714,7 @@ END:VCALENDAR`,
                           </div>
                         )
                       ) : (
-                        <p className='text-center text-stone-400 py-8'>Please select a date to see available times.</p>
+                        <p className='text-center text-stone-500 py-8'>Please select a date to see available times.</p>
                       )}
                     </div>
                   </div>
@@ -722,17 +722,17 @@ END:VCALENDAR`,
               </div>
             </AlertDialogDescription>
           </AlertDialogHeader>
-          <AlertDialogFooter className='flex sm:justify-center sm:items-center w-full gap-4 pt-4 border-t border-stone-600'>
+          <AlertDialogFooter className='flex sm:justify-center sm:items-center w-full gap-4 pt-4 border-t border-black/10'>
             <AlertDialogCancel 
               disabled={isProcessing}
-              className='bg-transparent text-stone-300 border-stone-500 hover:bg-stone-700 hover:text-stone-200'
+              className='bg-transparent text-black border-black/20 hover:bg-stone-100 hover:text-black'
             >
               Cancel
             </AlertDialogCancel>
             <Button 
               onClick={confirmReschedule}
               disabled={isProcessing || !selectedNewSlot}
-              className='bg-[#036901] hover:bg-[#028001] text-stone-50'
+              className='bg-black hover:bg-stone-800 text-white'
             >
               {isProcessing ? 'Rescheduling...' : 'Confirm Reschedule'}
             </Button>
@@ -740,39 +740,39 @@ END:VCALENDAR`,
         </AlertDialogContent>
       </AlertDialog>
       
-      <div className='relative z-40 w-full'>
-        <section className='flex flex-col gap-2 pb-4 text-stone-200 relative w-full'>
-          <div className='text-start w-full text-stone-200 text-sm py-2'>
+      <div className='relative z-40 w-full max-w-6xl mx-auto'>
+        <section className='flex flex-col gap-2 pb-4 text-stone-700 relative w-full'>
+          <div className='text-start w-full text-stone-700 text-sm py-2'>
             <h3 className='text-lg lg:text-xl font-medium '>
               {bookingSuccessTitle}
             </h3>
             <p className='font-extralight'>{bookingSuccessMessage}</p>
           </div>
           <div className='relative  h-8 w-full px-4'>
-            <hr className='absolute top-0 left-0  w-[15rem] h-[3px] bg-[#42FF00] transform  z-10' />
-            <hr className='absolute top-[1px] left-0 w-full h-[2px] bg-[#038101] z-0 opacity-50' />
+            <hr className='absolute top-0 left-0  w-[15rem] h-[3px] bg-black transform  z-10' />
+            <hr className='absolute top-[1px] left-0 w-full h-[2px] bg-black z-0 opacity-50' />
           </div>
         </section>
-        <section className='flex flex-col gap-12 mx-auto w-full md:w-8/12'>
+        <section className='flex flex-col gap-8 mx-auto w-full md:w-8/12'>
           <div>
-            <div className='border border-stone-400 rounded-t-xl p-6 px-12 flex flex-col gap-4'>
+            <div className='border border-black/10 bg-white rounded-t-2xl p-6 md:px-12 flex flex-col gap-4'>
               <div className='flex flex-col gap-2'>
                 <h3 className='text-lg'>{formattedDate}</h3>
-                <p className='text-xs font-light text-stone-400 pl-4'>
+                <p className='text-xs font-light text-stone-600 pl-4'>
                   {thankYouTime}
                 </p>
               </div>
               <div className='flex flex-col gap-2'>
                 <h3 className='text-lg'>{bookedItems[0].item_data.name}</h3>
-                <p className='text-xs font-light text-stone-400 pl-4'>
+                <p className='text-xs font-light text-stone-600 pl-4'>
                   With {barberName}
                 </p>
               </div>
             </div>
-            <div className='rounded-b-xl px-4 pt-10 pb-4 border border-stone-400'>
+            <div className='rounded-b-2xl bg-white px-4 pt-8 pb-4 border border-black/10 border-t-0 shadow-[0_12px_36px_rgba(0,0,0,0.05)]'>
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
-                  <Button className=' w-full text-xl bg-[#036901] text-stone-50 h-fit py-4 rounded-xl font-light'>
+                  <Button className=' w-full text-xl bg-black text-white h-fit py-4 rounded-xl font-light'>
                     Add to Calendar
                   </Button>
                 </DropdownMenuTrigger>
@@ -795,25 +795,25 @@ END:VCALENDAR`,
                 <div className='text-center flex flex-col text-xs gap-3 items-center justify-center'>
                   <Button
                     onClick={handleRescheduleBooking}
-                    className=' w-full bg-[#036901] text-stone-50 h-fit py-4 rounded-xl font-light'
+                    className=' w-full bg-black text-white h-fit py-4 rounded-xl font-light'
                   >
-                    <ClockHistory className='text-stone-50 w-6 h-auto' />
+                    <ClockHistory className='text-white w-6 h-auto' />
                   </Button>
                   Reschedule
                 </div>
                 <div className='text-center flex flex-col text-xs gap-3 items-center justify-center'>
                   <Button
                     onClick={() => setCancelDialog(true)}
-                    className=' w-full bg-[#036901] text-stone-50 h-fit py-4 rounded-xl font-light'
+                    className=' w-full bg-black text-white h-fit py-4 rounded-xl font-light'
                   >
-                    <XCircleFill className='text-stone-50 w-6 h-auto' />
+                    <XCircleFill className='text-white w-6 h-auto' />
                   </Button>
                   Cancel
                 </div>
                 <div className='text-center flex flex-col text-xs gap-3 items-center justify-center'>
                   <Link to={'/barbers'} className='w-full h-full'>
-                    <Button className=' w-full bg-[#036901] text-stone-50 h-fit py-4 rounded-xl font-light'>
-                      <ReplyFill className='text-stone-50 w-6 h-auto' />
+                    <Button className=' w-full bg-black text-white h-fit py-4 rounded-xl font-light'>
+                      <ReplyFill className='text-white w-6 h-auto' />
                     </Button>
                   </Link>
                   Rebook
@@ -821,11 +821,11 @@ END:VCALENDAR`,
               </div>
             </div>
           </div>
-          <div className='border border-stone-400 rounded-xl p-4 px-6 pt-6 flex flex-col gap-4'>
+          <div className='border border-black/10 bg-white rounded-2xl p-4 md:px-6 pt-6 flex flex-col gap-4 shadow-[0_12px_36px_rgba(0,0,0,0.05)]'>
             <h3 className='text-lg md:text-xl font-medium px-8'>Location</h3>
             <iframe
               src='https://www.google.com/maps?q=Faded+Lines+Barbershop+Malvern,+163+Glenferrie+Rd,+Malvern+VIC+3144&output=embed'
-              className='w-full rounded-xl'
+              className='w-full h-64 rounded-xl'
               frameBorder='0'
               style={{ border: 0 }}
               allowFullScreen={true}
@@ -835,11 +835,11 @@ END:VCALENDAR`,
             <div className=' p-4 px-8 flex justify-between gap-4'>
               <div className='flex flex-col gap-2'>
                 <h3 className='text-sm md:text-xl'>Fadedlines Barbershop</h3>
-                <p className='text-xs font-light text-stone-400'>
+                <p className='text-xs font-light text-stone-600'>
                   163 GLENFERRIE RD, MALVERN 3144, VICTORIA
                 </p>
               </div>
-              <Button className='rounded bg-stone-700 '>
+              <Button className='rounded-lg bg-black text-white hover:bg-stone-800'>
                 <a
                   href='https://maps.app.goo.gl/G6cN9QibRja7smjq5'
                   target='_blank'
@@ -850,20 +850,20 @@ END:VCALENDAR`,
               </Button>
             </div>
           </div>
-          <div className='border border-stone-400 rounded-xl py-8 px-12 flex flex-col gap-2'>
+          <div className='border border-black/10 bg-white rounded-2xl py-8 px-6 md:px-12 flex flex-col gap-2 shadow-[0_12px_36px_rgba(0,0,0,0.05)]'>
             <h3 className='text-lg font-medium'>Payment</h3>
-            <p className='text-base font-light text-stone-400'>
+            <p className='text-base font-light text-stone-600'>
               payment is due at your appointment
             </p>
           </div>
-          <div className='border border-stone-400 rounded-xl p-8 md:py-6 md:px-12 flex flex-col gap-4'>
+          <div className='border border-black/10 bg-white rounded-2xl p-6 md:py-6 md:px-12 flex flex-col gap-4 shadow-[0_12px_36px_rgba(0,0,0,0.05)]'>
             <div className='flex flex-col gap-8 text-sm'>
               <div>
                 <h3 className='font-medium text-xl pb-6 md:pb-0 md:text-base lg:text-xl'>
                   Cancellation Policy
                 </h3>
                 <div className='flex flex-col gap-4 relative'>
-                  <h4 className='text-xs md:text-md relative right-[-55%] lg:right-[-60%] font-light text-stone-950 bg-[#04C600] rounded-full w-fit px-4 py-1 opacity-90 flex gap-1'>
+                  <h4 className='text-xs md:text-md self-end font-light text-white bg-black rounded-full w-fit px-4 py-1 flex gap-1'>
                     Cancel Before
                     <span>
                       {dateObject.dayName}, {dateObject.monthName}{' '}
@@ -879,7 +879,7 @@ END:VCALENDAR`,
                   {dateObject.dayName}, {dateObject.monthName} {dateObject.day}
                 </span>
                 . After that, you may be charged a cancellation fee.{' '}
-                <a className='text-[#04C600] underline'>See full policy</a>
+                <a className='text-black underline'>See full policy</a>
               </p>
             </div>
           </div>
