@@ -39,7 +39,7 @@ export const PromotionalBanner: React.FC = () => {
     }
 
     return (
-        <div className="w-full bg-[var(--primary-color)] text-black py-3 px-4 relative z-50">
+        <div className="w-full bg-black text-white py-3 px-4 relative z-50">
             <div className="container mx-auto flex items-center justify-between gap-4">
                 <div className="flex-1 text-center">
                     <p className="text-sm md:text-base font-medium">{promotionalMessage}</p>

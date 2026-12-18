@@ -47,7 +47,7 @@ export const ProtectedRoute: React.FC<ProtectedRouteProps> = ({
           contextMessage="Please sign in to access this page"
         />
         {/* Show a loading state or empty page while modal is open */}
-        <div className="min-h-screen bg-black" />
+        <div className="min-h-screen bg-[#f5f5f3]" />
       </>
     );
   }

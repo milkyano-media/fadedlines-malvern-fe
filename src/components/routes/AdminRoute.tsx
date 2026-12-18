@@ -37,8 +37,8 @@ export const AdminRoute: React.FC<AdminRouteProps> = ({ children }) => {
   // Show loading state while checking authentication
   if (isLoading) {
     return (
-      <div className="min-h-screen bg-black flex items-center justify-center">
-        <div className="text-white">Loading...</div>
+      <div className="min-h-screen bg-[#f5f5f3] flex items-center justify-center">
+        <div className="text-black">Loading...</div>
       </div>
     );
   }
@@ -46,7 +46,7 @@ export const AdminRoute: React.FC<AdminRouteProps> = ({ children }) => {
   // Show nothing while redirecting
   if (!isAuthenticated || (user && user.role !== 'ADMIN')) {
     return (
-      <div className="min-h-screen bg-black" />
+      <div className="min-h-screen bg-[#f5f5f3]" />
     );
   }
 

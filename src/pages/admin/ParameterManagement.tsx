@@ -120,7 +120,7 @@ export default function ParameterManagement() {
     );
 
     return (
-        <div className="min-h-screen bg-black text-white p-8">
+        <div className="min-h-screen bg-[#f5f5f3] text-black p-8">
             <div className="max-w-7xl mx-auto space-y-6">
                 {/* Header */}
                 <div className="flex items-center justify-between">
@@ -128,7 +128,7 @@ export default function ParameterManagement() {
                         <Settings className="w-8 h-8" />
                         <div>
                             <h1 className="text-3xl font-bold">Parameter Management</h1>
-                            <p className="text-gray-400">Manage dynamic website appearance and behavior</p>
+                            <p className="text-stone-600">Manage dynamic website appearance and behavior</p>
                         </div>
                     </div>
                     <Button

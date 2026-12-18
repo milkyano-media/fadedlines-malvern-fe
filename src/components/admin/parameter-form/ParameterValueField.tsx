@@ -89,7 +89,7 @@ export function ParameterValueField({ control, paramType }: ParameterValueFieldP
                                         typeof field.value === "string" &&
                                         field.value.startsWith("data:image/") && (
                                             <div className="rounded-lg border border-theme-border p-3 bg-theme-card">
-                                                <p className="text-xs text-gray-400 mb-2">Preview:</p>
+                                                <p className="text-xs text-stone-600 mb-2">Preview:</p>
                                                 <img
                                                     src={field.value}
                                                     alt="Preview"

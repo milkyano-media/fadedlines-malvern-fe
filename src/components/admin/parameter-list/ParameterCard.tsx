@@ -33,7 +33,7 @@ export function ParameterCard({ parameter, onEdit, onToggle }: ParameterCardProp
                                 <Badge className={getCategoryColor(parameter.category)}>{parameter.category}</Badge>
                             </div>
                             {parameter.description && (
-                                <p className="text-xs text-gray-400 line-clamp-2">{parameter.description}</p>
+                                <p className="text-xs text-stone-600 line-clamp-2">{parameter.description}</p>
                             )}
                         </div>
                         <div className="flex items-center gap-2 flex-shrink-0">
@@ -54,11 +54,11 @@ export function ParameterCard({ parameter, onEdit, onToggle }: ParameterCardProp
 
                     {/* Value Row */}
                     <div className="flex items-center gap-3 pt-2 border-t border-theme-border">
-                        <Badge variant="outline" className="border-stone-700 flex-shrink-0">
+                        <Badge variant="outline" className="border-black/15 flex-shrink-0">
                             {parameter.type}
                         </Badge>
                         <div className="flex-1 min-w-0">
-                            <p className="text-sm font-mono truncate text-gray-300">
+                            <p className="text-sm font-mono truncate text-stone-700">
                                 {typeof parameter.value === "object"
                                     ? JSON.stringify(parameter.value)
                                     : String(parameter.value)}

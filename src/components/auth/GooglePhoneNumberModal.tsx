@@ -115,7 +115,7 @@ const GooglePhoneNumberModal: React.FC<GooglePhoneNumberModalProps> = ({
 
   return (
     <Dialog open={isOpen} onOpenChange={handleOpenChange}>
-      <DialogContent className="sm:max-w-md bg-[#010401] border border-stone-800">
+      <DialogContent className="sm:max-w-md bg-white text-black border border-black/10">
         <DialogHeader>
           <DialogTitle className="text-center text-xl font-semibold">
             Complete Your Profile
@@ -134,11 +134,11 @@ const GooglePhoneNumberModal: React.FC<GooglePhoneNumberModalProps> = ({
             )}
             <div>
               <p className="font-medium">{profile.firstName} {profile.lastName}</p>
-              <p className="text-sm text-gray-400">{profile.email}</p>
+              <p className="text-sm text-stone-600">{profile.email}</p>
             </div>
           </div>
 
-          <p className="text-sm text-gray-300 text-center">
+          <p className="text-sm text-stone-700 text-center">
             We need your phone number to complete your account setup and send booking confirmations.
           </p>
 
@@ -183,7 +183,7 @@ const GooglePhoneNumberModal: React.FC<GooglePhoneNumberModalProps> = ({
               <Button
                 type="submit"
                 disabled={isLoading}
-                className="flex-1 bg-[#036901] hover:bg-[#025501]"
+                className="flex-1 bg-black hover:bg-stone-800 text-white"
               >
                 {isLoading ? "Creating Account..." : "Complete Registration"}
               </Button>

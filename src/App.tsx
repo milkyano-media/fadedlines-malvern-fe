@@ -1,7 +1,6 @@
 import "@/App.scss";
 import { Toaster } from "@/components/ui/toaster";
 import { AuthProvider } from "@/contexts/AuthContext";
-import { useParameterValue } from "@/hooks/useParameter";
 import AppRoutes from "@/routes";
 import { ThemeProvider } from "@/ThemeProvider";
 import "@fontsource-variable/inter";
@@ -9,27 +8,22 @@ import React, { useEffect } from "react";
 import Color from "color";
 
 const App: React.FC = () => {
-    // Fetch all theme color parameters
-    const primaryColor = useParameterValue<string>("theme.primary_color", "#33FF00");
-    const backgroundColor = useParameterValue<string>("theme.background_color", "#000000");
-    const borderColor = useParameterValue<string>("theme.border_color", "#33ff00");
-    const textColorPrimary = useParameterValue<string>("theme.text_color_primary", "#33ff00");
-    const textColorSecondary = useParameterValue<string>("theme.text_color_secondary", "#ffffff");
-    const shadowColorParameter = useParameterValue<string>("theme.shadow_color", "#33ff00");
+    // Use Oakleigh light-theme palette defaults (white background, crisp black accents)
+    const primaryColor = "#111111";
+    const backgroundColor = "#ffffff";
+    const borderColor = "#e5e5e5";
+    const textColorPrimary = "#111111";
+    const textColorSecondary = "#111111";
+    const shadowColorParameter = "#000000";
 
     useEffect(() => {
-        // Apply all theme colors to CSS custom properties on root element
-
-        // Increase the opacity of shadow colow parameter
         const shadowColorParameterOpacitied = Color(shadowColorParameter).alpha(0.1).hsl().toString();
 
-        // setup primary color variation
         const primaryColor20 = Color(primaryColor).lightness(20).hsl().string();
         const primaryColor35 = Color(primaryColor).lightness(35).hsl().string();
         const primaryColor50 = Color(primaryColor).lightness(50).hsl().string();
 
-        // setup text primary color variation
-        const textColorPrimary85 = Color(textColorPrimary).lightness(85).hsl().string();
+        const textColorPrimary85 = Color(textColorPrimary).lightness(40).hsl().string();
 
         const colors = {
             "--primary-color-20": primaryColor20,
@@ -54,18 +48,12 @@ const App: React.FC = () => {
             }
         });
 
-        if (textColorSecondary) {
-            document.body.style.color = textColorSecondary;
-        }
-
-        // Apply background color to body element
-        if (backgroundColor) {
-            document.body.style.backgroundColor = backgroundColor;
-        }
-    }, [primaryColor, backgroundColor, borderColor, textColorPrimary, textColorSecondary, shadowColorParameter]);
+        document.body.style.color = textColorSecondary;
+        document.body.style.backgroundColor = backgroundColor;
+    }, []);
 
     return (
-        <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
+        <ThemeProvider defaultTheme="light" storageKey="vite-ui-theme-light">
             <AuthProvider>
                 <div className="App">
                     <AppRoutes />

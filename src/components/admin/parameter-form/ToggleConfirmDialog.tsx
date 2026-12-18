@@ -31,7 +31,7 @@ export function ToggleConfirmDialog({
 }: ToggleConfirmDialogProps) {
     return (
         <Dialog open={isOpen} onOpenChange={onClose}>
-            <DialogContent className="bg-theme-card border-theme-border text-white">
+            <DialogContent className="bg-white border-black/10 text-black">
                 <DialogHeader>
                     <DialogTitle>Confirm Parameter Status Change</DialogTitle>
                     <DialogDescription>Are you sure you want to change the status of this parameter?</DialogDescription>
@@ -39,16 +39,16 @@ export function ToggleConfirmDialog({
                 {parameter && (
                     <div className="space-y-3 py-4">
                         <div className="rounded-lg bg-theme-card border border-theme-border p-4">
-                            <p className="text-sm text-gray-400 mb-1">Parameter</p>
+                            <p className="text-sm text-stone-600 mb-1">Parameter</p>
                             <p className="font-mono text-sm">{parameter.key}</p>
                         </div>
                         <div className="rounded-lg bg-theme-card border border-theme-border p-4">
-                            <p className="text-sm text-gray-400 mb-1">Status Change</p>
+                            <p className="text-sm text-stone-600 mb-1">Status Change</p>
                             <div className="flex items-center gap-3">
                                 <Badge variant={currentStatus ? "default" : "secondary"}>
                                     {currentStatus ? "Active" : "Inactive"}
                                 </Badge>
-                                <span className="text-gray-400">→</span>
+                                <span className="text-stone-600">â†’</span>
                                 <Badge variant={!currentStatus ? "default" : "secondary"}>
                                     {!currentStatus ? "Active" : "Inactive"}
                                 </Badge>
@@ -56,7 +56,7 @@ export function ToggleConfirmDialog({
                         </div>
                         <div className="rounded-lg bg-yellow-900/20 border border-yellow-500/50 p-4">
                             <p className="text-sm text-yellow-200">
-                                ⚠️ This will {currentStatus ? "disable" : "enable"} this parameter on the live website
+                                âš ï¸ This will {currentStatus ? "disable" : "enable"} this parameter on the live website
                                 immediately.
                             </p>
                         </div>

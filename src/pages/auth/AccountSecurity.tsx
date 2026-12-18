@@ -167,11 +167,11 @@ export default function AccountSecurity() {
                       <FormLabel>New Password</FormLabel>
                       <FormControl>
                         <div className="relative">
-                          <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                          <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                           <Input
                             {...field}
                             type={showNewPassword ? 'text' : 'password'}
-                            className="pl-10 pr-10 bg-transparent border-stone-700"
+                            className="pl-10 pr-10 bg-transparent border-black/15"
                           />
                           <Button
                             type="button"
@@ -181,9 +181,9 @@ export default function AccountSecurity() {
                             className="absolute right-0 top-0 h-full px-3 hover:bg-transparent"
                           >
                             {showNewPassword ? (
-                              <EyeOff className="h-4 w-4 text-gray-400" />
+                              <EyeOff className="h-4 w-4 text-stone-600" />
                             ) : (
-                              <Eye className="h-4 w-4 text-gray-400" />
+                              <Eye className="h-4 w-4 text-stone-600" />
                             )}
                           </Button>
                         </div>
@@ -204,11 +204,11 @@ export default function AccountSecurity() {
                       <FormLabel>Confirm New Password</FormLabel>
                       <FormControl>
                         <div className="relative">
-                          <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                          <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                           <Input
                             {...field}
                             type={showConfirmPassword ? 'text' : 'password'}
-                            className="pl-10 pr-10 bg-transparent border-stone-700"
+                            className="pl-10 pr-10 bg-transparent border-black/15"
                           />
                           <Button
                             type="button"
@@ -218,9 +218,9 @@ export default function AccountSecurity() {
                             className="absolute right-0 top-0 h-full px-3 hover:bg-transparent"
                           >
                             {showConfirmPassword ? (
-                              <EyeOff className="h-4 w-4 text-gray-400" />
+                              <EyeOff className="h-4 w-4 text-stone-600" />
                             ) : (
-                              <Eye className="h-4 w-4 text-gray-400" />
+                              <Eye className="h-4 w-4 text-stone-600" />
                             )}
                           </Button>
                         </div>
@@ -233,7 +233,7 @@ export default function AccountSecurity() {
                 <Button
                   type="submit"
                   disabled={isLoading}
-                  className="bg-[#036901] hover:bg-[#025501]"
+                  className="bg-black hover:bg-stone-800 text-white"
                 >
                   {isLoading ? 'Setting Password...' : 'Set New Password'}
                 </Button>
@@ -251,11 +251,11 @@ export default function AccountSecurity() {
                     <FormLabel>New Password</FormLabel>
                     <FormControl>
                       <div className="relative">
-                        <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                        <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                         <Input
                           {...field}
                           type={showNewPassword ? 'text' : 'password'}
-                          className="pl-10 pr-10 bg-transparent border-stone-700"
+                          className="pl-10 pr-10 bg-transparent border-black/15"
                         />
                         <Button
                           type="button"
@@ -265,9 +265,9 @@ export default function AccountSecurity() {
                           className="absolute right-0 top-0 h-full px-3 hover:bg-transparent"
                         >
                           {showNewPassword ? (
-                            <EyeOff className="h-4 w-4 text-gray-400" />
+                            <EyeOff className="h-4 w-4 text-stone-600" />
                           ) : (
-                            <Eye className="h-4 w-4 text-gray-400" />
+                            <Eye className="h-4 w-4 text-stone-600" />
                           )}
                         </Button>
                       </div>
@@ -288,11 +288,11 @@ export default function AccountSecurity() {
                     <FormLabel>Confirm New Password</FormLabel>
                     <FormControl>
                       <div className="relative">
-                        <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                        <Lock className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                         <Input
                           {...field}
                           type={showConfirmPassword ? 'text' : 'password'}
-                          className="pl-10 pr-10 bg-transparent border-stone-700"
+                          className="pl-10 pr-10 bg-transparent border-black/15"
                         />
                         <Button
                           type="button"
@@ -302,9 +302,9 @@ export default function AccountSecurity() {
                           className="absolute right-0 top-0 h-full px-3 hover:bg-transparent"
                         >
                           {showConfirmPassword ? (
-                            <EyeOff className="h-4 w-4 text-gray-400" />
+                            <EyeOff className="h-4 w-4 text-stone-600" />
                           ) : (
-                            <Eye className="h-4 w-4 text-gray-400" />
+                            <Eye className="h-4 w-4 text-stone-600" />
                           )}
                         </Button>
                       </div>
@@ -317,7 +317,7 @@ export default function AccountSecurity() {
               <Button
                 type="submit"
                 disabled={isLoading}
-                className="bg-[#036901] hover:bg-[#025501]"
+                className="bg-black hover:bg-stone-800 text-white"
               >
                 {isLoading ? 'Updating...' : 'Change Password'}
               </Button>

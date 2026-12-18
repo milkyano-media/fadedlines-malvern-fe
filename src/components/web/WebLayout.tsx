@@ -25,7 +25,7 @@ const WebLayout: React.FC<WebLayoutProps> = ({ children, gap = "gap-40" }) => {
     }, [location.pathname, sendEvent]);
 
     return (
-        <div className={`font-poppins`}>
+        <div className={`font-poppins overflow-x-clip`}>
             <h1 className="hidden">Faded Lines Barber Shop</h1>
             {/* Promotional banner - appears at very top when enabled */}
             <PromotionalBanner />

@@ -95,10 +95,10 @@ export default function AccountProfile() {
                     <FormLabel>First Name</FormLabel>
                     <FormControl>
                       <div className="relative">
-                        <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                        <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                         <Input
                           {...field}
-                          className="pl-10 bg-transparent border-stone-700"
+                          className="pl-10 bg-transparent border-black/15"
                         />
                       </div>
                     </FormControl>
@@ -115,10 +115,10 @@ export default function AccountProfile() {
                     <FormLabel>Last Name</FormLabel>
                     <FormControl>
                       <div className="relative">
-                        <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                        <User className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                         <Input
                           {...field}
-                          className="pl-10 bg-transparent border-stone-700"
+                          className="pl-10 bg-transparent border-black/15"
                         />
                       </div>
                     </FormControl>
@@ -136,11 +136,11 @@ export default function AccountProfile() {
                   <FormLabel>Email Address</FormLabel>
                   <FormControl>
                     <div className="relative">
-                      <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
+                      <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-stone-600" />
                       <Input
                         {...field}
                         type="email"
-                        className="pl-10 bg-transparent border-stone-700"
+                        className="pl-10 bg-transparent border-black/15"
                       />
                     </div>
                   </FormControl>
@@ -150,11 +150,11 @@ export default function AccountProfile() {
             />
 
             <div className="bg-theme-card rounded-lg p-4">
-              <div className="flex items-center gap-3 text-gray-400">
+              <div className="flex items-center gap-3 text-stone-600">
                 <Phone className="w-4 h-4" />
                 <div>
                   <p className="text-sm font-medium">Phone Number</p>
-                  <p className="text-white">{user?.phoneNumber}</p>
+                  <p className="text-black">{user?.phoneNumber}</p>
                 </div>
               </div>
             </div>
@@ -162,7 +162,7 @@ export default function AccountProfile() {
             <Button
               type="submit"
               disabled={isLoading}
-              className="bg-[#036901] hover:bg-[#025501]"
+              className="bg-black hover:bg-stone-800 text-white"
             >
               {isLoading ? 'Updating...' : 'Update Profile'}
             </Button>
