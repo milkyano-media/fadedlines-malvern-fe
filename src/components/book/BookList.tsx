@@ -17,7 +17,8 @@ import { ChevronDown, ChevronUp } from "lucide-react";
 import Josh from "@/assets/web/barbers/booking-list/josh-book.jpeg";
 import John from "@/assets/web/barbers/booking-list/john-book.jpg";
 import Mike from "@/assets/web/barbers/booking-list/mike-book.jpg";
-import Humza from "@/assets/web/barbers/booking-list/humza-book.jpeg";
+// import Humza from "@/assets/web/barbers/booking-list/humza-book-original.jpeg"; // Original, swapped temporarily for price update
+import Humza from "@/assets/web/barbers/booking-list/humza-book.webp";
 import Liem from "@/assets/web/barbers/booking-list/liem-book.jpeg";
 import Roland from "@/assets/web/barbers/booking-list/roland-book.png";
 import Nathan from "@/assets/web/barbers/booking-list/nathan-book.jpeg";
@@ -49,6 +50,11 @@ const barberImages: { [key: string]: string } = {
   AYAN: Ayan,
   VIRONE: Virone,
   ALIDAHIR: Alidahir,
+};
+
+// Override IG handles that take precedence over any handle embedded in Square display_name
+const barberInstagramOverride: { [key: string]: string } = {
+  HUMZA: "@huffades",
 };
 
 // Fallback IG handles for barbers whose Square display_name doesn't embed one
@@ -295,9 +301,12 @@ const BookList = () => {
   };
 
   const getBarberInstagram = (displayName: string): string => {
+    const upperName = displayName.toUpperCase();
+    for (const [key, value] of Object.entries(barberInstagramOverride)) {
+      if (upperName.includes(key)) return value;
+    }
     const fromName = displayName.match(/@[^\s(]+/)?.[0];
     if (fromName) return fromName;
-    const upperName = displayName.toUpperCase();
     for (const [key, value] of Object.entries(barberInstagramFallback)) {
       if (upperName.includes(key)) return value;
     }
